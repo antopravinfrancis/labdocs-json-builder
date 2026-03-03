@@ -1,0 +1,25 @@
+{
+  "name": "labdocs-json-builder",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "labdocs-build": "src/index.js"
+  },
+  "scripts": {
+    "build": "node src/index.js",
+    "test": "node src/index.js --docs-dir test/fixtures/simple-test-lab/labdocs/docs --config-dir test/fixtures/simple-test-lab/labdocs/config --out-dir test/fixtures/simple-test-lab/labdocs/json",
+    "test:unit": "node --test test/*.test.js"
+  },
+  "keywords": ["labdocs", "markdown", "ast", "json"],
+  "author": "",
+  "license": "ISC",
+  "description": "Converts Markdown documentation files to AST JSON, replacing MkDocs.",
+  "dependencies": {
+    "js-yaml": "^4.1.1",
+    "lunr": "^2.3.9",
+    "remark-gfm": "^4.0.1",
+    "remark-parse": "^11.0.0",
+    "unified": "^11.0.5"
+  }
+}

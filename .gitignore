@@ -1,0 +1,4 @@
+node_modules/
+json/
+**/labdocs/json/
+.DS_Store
